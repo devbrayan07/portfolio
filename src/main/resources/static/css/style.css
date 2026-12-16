@@ -1,0 +1,95 @@
+:root {
+    --color-primary: #D97757;
+    --color-background: #101010;
+    --color-surface: #191919;
+    --color-text: #F5F5F0;
+    --color-text-secondary: #A1A1AA;
+    --color-border: #303030;
+    --font-primary: 'Source Serif 4', serif;
+    --font-code: 'JetBrains Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+.header {
+    width: 100%;
+    background-color: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 32px;
+}
+
+.logo {
+    font-family: var(--font-code);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.logo code {
+    font-family: inherit;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+}
+
+.navbar a {
+    font-family: var(--font-code);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--color-primary);
+
+}
+
+.btn-curriculo {
+    color: var(--color-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    background-color: transparent;
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-family: var(--font-code);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.btn-curriculo:hover {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+
+}
+
