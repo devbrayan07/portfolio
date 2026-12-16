@@ -5,33 +5,81 @@
     <title>Brayan Campos | Software Engineer</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:wght@300;400;500;600&display=swap">
+    <script src="/js/terminal.js" defer></script>
+
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Source+Serif+4:wght@300;400;500;600&display=swap">
     <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-    <header class="header">
-        <div class="header-container">
-            <a href="#inicio" class="logo">
+<header class="header">
+    <div class="header-container">
+        <a href="#inicio" class="logo">
 
-               <code>&lt;/brayan&gt;</code>
-            </a>
+            <code>&lt;/brayan&gt;</code>
+        </a>
 
-            <nav class="navbar">
-                <ul>
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                    <li><a href="#experiencia">Experiência</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#experiencia">Experiência</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
 
-            <a href="/documents/Curriculo_Brayan_Campos.pdf" download class="btn-curriculo">Baixar currículo</a>
+        <a href="/documents/Curriculo_Brayan_Campos.pdf" download class="btn-curriculo">Baixar currículo</a>
+    </div>
+</header>
+<main>
+    <section class="hero" id="inicio">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-greeting">Olá, eu sou</span>
+                <h1 class="hero-name">Brayan Campos</h1>
+                <h2 class="hero-role">Software Engineer</h2>
+                <p class="hero-description">Estudante de Engenharia de Software, desenvolvedor e CEO da A.R.A.</p>
+                <div class="hero-actions">
+                    <a href="#projetos" class="btn-primary">Ver projetos</a>
+                    <a href="#contato" class="btn-secondary">Entrar em contato</a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/devbrayan07" class="social-link" rel="noopener noreferrer"
+                       target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/brayan-campos-b6b628394/" class="social-link"
+                       rel="noopener noreferrer" target="_blank">Linkedin</a>
+                </div>
+            </div>
+
+            <div class="hero-terminal">
+                <div class="terminal-header">
+                    <div class="terminal-controls">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                    </div>
+
+                    <span class="terminal-title">brayan@portfolio: ~</span>
+                </div>
+                <div class="terminal-body">
+                    <div class="terminal-output" id="terminal-output" role="log" aria-live="polite">
+                        <p>Bem-vindo ao terminal de Brayan Campos.</p>
+                        <p>Digite 'help' para visualizar os comandos disponíveis.</p>
+                    </div>
+
+                    <form class="terminal-input-line" id="terminal-form">
+                            <span class="terminal-prompt">
+                                brayan@portfolio:~$
+                            </span>
+
+                        <input type="text" id="terminal-input" class="terminal-input" autocomplete="off"
+                               spellcheck="false" aria-label="Digite um comando">
+                    </form>
+                </div>
+            </div>
         </div>
-    </header>
-    <main>
-        <h1>Brayan Campos</h1>
-        <p>Estudante de Engenharia de Software.</p>
-    </main>
+    </section>
+</main>
 </body>
 </html>
