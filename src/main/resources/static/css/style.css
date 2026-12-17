@@ -10,6 +10,12 @@
     --terminal-red:#FF5F56;
     --terminal-yellow:#FFBD2E;
     --terminal-green:#27C93F;
+    --json-key: #9CDCFE;
+    --json-string: #CE9178;
+    --json-number: #B5CEA8;
+    --json-boolean: #569CD6;
+    --editor-header: #222222;
+    --editor-line: #858585;
 
     --font-primary: 'Source Serif 4', serif;
     --font-code: 'JetBrains Mono', monospace;
@@ -19,6 +25,68 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+.about {
+    width: 100%;
+    padding: 120px 32px;
+    background-color: var(--color-background);
+    border-top: 1px solid var(--color-border);
+    scroll-margin-top: 90px;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+    max-width: 1136px;
+    margin: 0 auto;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.section-label {
+    font-family: var(--font-code);
+    font-size: 15px;
+    color: var(--color-primary);
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+.section-title {
+    font-family: var(--font-primary);
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 500;
+    color: var(--color-text);
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.about-description {
+    font-family: var(--font-primary);
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+}
+
+.about-description strong {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.about-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    overflow: hidden;
+    min-width: 0;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
 }
 
 body {
@@ -128,7 +196,6 @@ body {
 
 .hero-terminal {
     width: 100%;
-    min-height: 350px;
     background-color: var(--color-surface);
     border-radius: 12px;
     overflow: hidden;
@@ -139,7 +206,6 @@ body {
     display: flex;
     flex-direction: column;
     height: 360px;
-    min-height: 0;
 }
 
 
@@ -228,8 +294,8 @@ body {
 
 .btn-primary:hover {
     transform: translateY(-3px);
-    background-color: #E68A6B;
-    color: var(--color-primary-hover);
+    background-color: var(--color-primary-hover);
+    color: var(--color-background);
 }
 
 .btn-secondary:hover {
@@ -379,15 +445,91 @@ a:focus-visible {
 
 .btn-curriculo:hover i {
     transform: translateY(3px);
-    transition: transform 0.3s ease;
 }
 
 .btn-primary:hover i {
     transform: scale(1.15);
-    transition: transform 0.3s ease;
 }
 
 .btn-secondary:hover i {
     transform: translateX(3px);
+}
+
+
+.btn-curriculo i, .btn-primary i, .btn-secondary i {
     transition: transform 0.3s ease;
 }
+
+.code-header {
+    display: flex;
+    align-items: center;
+    background-color: var(--editor-header);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.code-tab {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 20px;
+    background-color: var(--color-surface);
+    border-top: 2px solid var(--color-primary);
+    font-family: var(--font-code);
+    font-size: 14px;
+    color: var(--color-text);
+}
+
+.code-tab i {
+    color: #F1C40F;
+    font-size: 18px;
+}
+
+.code-body {
+    padding: 24px;
+    overflow-x: auto;
+    background-color: var(--color-surface);
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) var(--color-surface);
+}
+
+.code-body pre, .code-body code {
+    font-family: var(--font-code);
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--color-text);
+}
+
+.json-key {
+    color: var(--json-key);
+}
+
+.json-string {
+    color: var(--json-string);
+}
+
+.json-number {
+    color: var(--json-number);
+}
+
+.json-boolean {
+    color: var(--json-boolean);
+}
+
+.code-body code {
+    counter-reset: line;
+}
+
+.code-line {
+    counter-increment: line;
+}
+
+.code-line::before {
+    content: counter(line);
+    display: inline-block;
+    width: 2ch;
+    margin-right: 20px;
+    text-align: right;
+    color: var(--editor-line);
+    user-select: none;
+}
+
