@@ -91,6 +91,10 @@ body {
     font-family: var(--font-code);
     font-size: 14px;
     font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
 }
 
 .btn-curriculo:hover {
@@ -247,6 +251,19 @@ body {
     font-family: var(--font-code);
     text-decoration: none;
     transition: color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-link i {
+    font-size: 17px;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+.social-link:hover i {
+    transform: scale(1.15);
 }
 
 .social-link:hover {
@@ -352,4 +369,25 @@ a:focus-visible {
     border: 1px solid var(--color-primary);
     transition: border-color 0.3s ease, box-shadow 0.3s ease;
     box-shadow: 0 0 20px rgba(217, 119,87, 0.15);
+}
+
+.terminal-input:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+    border-radius: 3px;
+}
+
+.btn-curriculo:hover i {
+    transform: translateY(3px);
+    transition: transform 0.3s ease;
+}
+
+.btn-primary:hover i {
+    transform: scale(1.15);
+    transition: transform 0.3s ease;
+}
+
+.btn-secondary:hover i {
+    transform: translateX(3px);
+    transition: transform 0.3s ease;
 }

@@ -3,6 +3,7 @@ console.log("JavaScript carregado com sucesso!")
 const terminalForm = document.getElementById("terminal-form");
 const terminalInput = document.getElementById("terminal-input");
 const terminalOutput = document.getElementById("terminal-output");
+const terminalBody = document.querySelector(".terminal-body");
 
 const commandHistory = [];
 
@@ -22,6 +23,11 @@ const commands = {
 }
 
 const availableCommands = ["help", "clear", ...Object.keys(commands)];
+
+
+function scrollToBottom(scrollTop, scrollHeight) {
+    terminalBody.scrollTop = terminalBody.scrollHeight;
+}
 
 
 
@@ -66,6 +72,8 @@ terminalForm.addEventListener("submit", function (event) {
     } else {
         printOutput("Comando não encontrado. Digite 'help'");
     }
+
+    scrollToBottom();
 });
 
 
