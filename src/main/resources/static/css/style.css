@@ -533,3 +533,45 @@ a:focus-visible {
     user-select: none;
 }
 
+.technology-icon {
+    font-size: 42px;
+    color: var(--color-primary);
+}
+
+.technologies {
+    padding: 120px 32px;
+    background-color: var(--color-background);
+    border-top: 1px solid var(--color-border);
+}
+
+.technologies-container {
+    max-width: 1136px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.technologies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+    gap: 24px;
+    margin-top: 48px;
+}
+
+.technology-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 28px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+technology-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--color-primary);
+    box-shadow: 0 12px 32px rgba(217, 119, 87, 0.12);
+}
