@@ -22,6 +22,8 @@ public class HomeController {
 
         model.addAttribute("technologies", technologyService.getTechnologies());
 
+        model.addAttribute("categorias", technologyService.getCategories());
+
         return "index";
     }
 

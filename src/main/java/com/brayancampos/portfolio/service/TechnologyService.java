@@ -124,4 +124,9 @@ System.out.println("Total de tecnologias: " + technologies.size());
          return technologies;
     }
 
+
+public List<String> getCategories() {
+    return getTechnologies().stream().map(Technology::getCategory).distinct().toList();
+}
+
 }
