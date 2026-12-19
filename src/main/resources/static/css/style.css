@@ -556,7 +556,7 @@ a:focus-visible {
     text-transform: uppercase;
 }
 
-.technolgy-description {
+.technology-description {
     font-family: var(--font-primary);
     font-size: 16px;
     color: var(--color-text-secondary);
@@ -614,13 +614,13 @@ a:focus-visible {
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-technology-card:hover {
+.technology-card:hover {
     transform: translateY(-6px);
     border-color: var(--color-primary);
     box-shadow: 0 12px 32px rgba(217, 119, 87, 0.12);
 }
 
-.techonology-filters {
+.technology-filters {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -655,5 +655,238 @@ technology-card:hover {
 
 .technology-card[hidden] {
     display: none;
+}
+
+.projects {
+    padding: 120px 32px;
+    background-color: var(--color-background);
+    border-top: 1px solid var(--color-border);
+}
+
+.projects-container {
+    max-width: 1136px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+    gap: 32px;
+    margin-top: 48px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    overflow: hidden;
+    min-width: 0;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--color-primary);
+    box-shadow: 0 16px 40px rgba(217, 119, 87, 0.12);
+}
+
+.project-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background-color: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.project-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 40px;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.project-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(
+        circle at center,
+        rgba(217, 119, 87, 0.12),
+        transparent 75%
+    );
+}
+
+.project-placeholder i {
+    font-size: 72px;
+    color: var(--color-primary);
+    opacity: 0.7;
+    transition: transform 0.4s ease,
+                opacity 0.4s ease;
+}
+
+.project-card:hover .project-placeholder i {
+    transform: scale(1.15) rotate(-5deg);
+    opacity: 1;
+}
+
+.project-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background-color: rgba(16, 16, 16, 0.85);
+    border: 1px solid rgba(217, 119, 87, 0.4);
+    color: var(--color-primary);
+    font-family: var(--font-code);
+    font-size: 12px;
+    font-weight: 500;
+    backdrop-filter: blur(8px);
+}
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    gap: 16px;
+    padding: 28px;
+}
+
+.project-name {
+    font-family: var(--font-primary);
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--color-text);
+}
+
+.project-description {
+    font-family: var(--font-primary);
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+}
+
+.project-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-code);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: var(--color-text-secondary);
+}
+
+.project-status::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: currentColor;
+}
+
+.project-status[data-status="IN_DEVELOPMENT"] {
+    color: #FB923C;
+}
+
+.project-status[data-status="COMPLETED"] {
+    color: #4ADE80;
+}
+
+.project-status[data-status="PAUSED"] {
+    color: #FACC15;
+}
+
+.project-status[data-status="ARCHIVED"] {
+    color: #A1A1AA;
+}
+
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.project-technology {
+    padding: 5px 12px;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    font-family: var(--font-code);
+    font-size: 12px;
+    color: var(--color-text-secondary);
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.project-technology:hover {
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.project-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-code);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.project-links i {
+    font-size: 17px;
+    transition: transform 0.3s ease;
+}
+
+.project-links:hover, .project-links:focus-visible {
+    color: var(--color-primary);
+}
+
+.project-links:hover i {
+    transform: translateY(-3px);
+}
+
+.project-card[data-project-id="1"] .project-image {
+    background-color: #0C5149;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.project-card[data-project-id="1"] .project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    padding: 44px 8% 20px;
+}
+
+.project-card[data-project-id="1"] .project-badge {
+    top: 12px;
+    right: 12px;
+}
+
+.project-card[data-project-id="1"]:hover .project-image img {
+    transform: none;
 }
 
